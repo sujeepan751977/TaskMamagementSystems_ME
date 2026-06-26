@@ -1,0 +1,6 @@
+@TaskMamagementSystem_HostAddress = http://localhost:5236
+
+GET {{TaskMamagementSystem_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
